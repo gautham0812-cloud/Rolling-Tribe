@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OI — Original Intelligence</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #111;
+      line-height: 1.6;
+      background: #fafafa;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-top: 60px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: #888;
+      margin-bottom: 20px;
+    }
+
+    .subhead {
+      font-size: 20px;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #555;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 14px 24px;
+      margin: 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .primary {
+      background: #111;
+      color: #fff;
+    }
+
+    .secondary {
+      border: 1px solid #ccc;
+      color: #111;
+    }
+
+    .section {
+      margin-top: 80px;
+    }
+
+    .quote {
+      font-size: 20px;
+      font-style: italic;
+      margin: 30px 0;
+      padding-left: 20px;
+      border-left: 3px solid #111;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 100px;
+      font-size: 14px;
+      color: #777;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container hero">
+    <div class="eyebrow">Original Intelligence</div>
+
+```
+<h1>Ask a human.<br>A real one.</h1>
+
+<p class="subhead">
+  When the answer matters — your health, your money, your life —  
+  you don’t need more information.  
+  You need someone who understands and stands by what they say.
+</p>
+
+<a href="#" class="cta primary">Ask your first question →</a>
+<a href="#" class="cta secondary">Become a founding Guru →</a>
+```
+
+  </div>
+
+  <div class="container section">
+    <h2>The internet answers everything.<br>Except what actually matters.</h2>
+    <p>
+      Search gives you links. AI gives you summaries. Forums give you opinions.
+    </p>
+    <p>
+      But when the question is real —  
+      “Should I take this treatment?”  
+      “Is this contract safe?”  
+      “What do I do now?”
+    </p>
+    <p>
+      You don’t want content.  
+      You want someone who knows — and cares enough to answer properly.
+    </p>
+  </div>
+
+  <div class="container section">
+    <h2>OI is built for questions that deserve a human answer.</h2>
+    <p>
+      Not faster answers. Better ones.
+    </p>
+    <p>
+      You ask in your own words.  
+      A real expert reads it, thinks, and responds — on their time.
+    </p>
+    <p>
+      Not optimized. Not automated. <strong>Accountable.</strong>
+    </p>
+  </div>
+
+  <div class="container section">
+    <h2>How it works</h2>
+    <p><strong>1. You ask</strong> — Write your question like you would to someone you trust.</p>
+    <p><strong>2. We match you</strong> — Relevant experts are notified.</p>
+    <p><strong>3. They think</strong> — Thoughtful, considered responses.</p>
+    <p><strong>4. You go deeper</strong> — Follow-ups, context, real conversation.</p>
+  </div>
+
+  <div class="container section">
+    <h2>This is not a Q&A platform</h2>
+    <p><strong>Real judgment</strong> — Not options. Actual thinking.</p>
+    <p><strong>Accountability</strong> — Real names, real people.</p>
+    <p><strong>Wisdom</strong> — Not just credentials.</p>
+    <p><strong>Slower on purpose</strong> — Because depth takes time.</p>
+  </div>
+
+  <div class="container section">
+    <h2>What a real answer feels like</h2>
+
+```
+<div class="quote">
+  “From what you described, this isn’t just a decision — it’s a risk tradeoff.
+  If I were you, I would wait 2–3 weeks before committing.”
+</div>
+
+<div class="quote">
+  “Most people rush this stage. I wouldn’t.
+  The cost of moving too early is higher than waiting.”
+</div>
+```
+
+  </div>
+
+  <div class="container section">
+    <h2>For people worth listening to</h2>
+    <p>
+      OI is not a platform to chase volume.  
+      It’s a place to build a body of work.
+    </p>
+    <p>
+      Answer meaningful questions. On your schedule. Under your name.
+    </p>
+
+```
+<a href="#" class="cta secondary">Become a founding Guru →</a>
+```
+
+  </div>
+
+  <div class="container section">
+    <div class="quote">
+      AI gives you speed.<br>
+      OI gives you accountability.<br><br>
+      When the answer matters,  
+      you deserve a human being who will stand by what they say.
+    </div>
+  </div>
+
+  <div class="container hero">
+    <h2>To be intelligent, is to be human.</h2>
+    <a href="#" class="cta primary">Get early access →</a>
+  </div>
+
+  <div class="footer">
+    © 2026 OI — Original Intelligence
+  </div>
+
+</body>
+</html>
